@@ -35,7 +35,7 @@ You do **not** need App Review while the app only posts to accounts you own or m
        META_APP_ID=YOUR_APP_ID
        META_APP_SECRET=YOUR_APP_SECRET
 
-Never share this file or show it in a screenshot.
+Never share this file or show it in a screenshot. If the app secret leaks, reset it on the same page.
 
 ## 3. Get an access token
 
@@ -48,7 +48,9 @@ Never share this file or show it in a screenshot.
    - `pages_read_engagement`
    - `ads_management` and `ads_read`, only if your access to the Page comes through a Meta business account
 4. Generate the token. Approve the Page **and** the Instagram account you want to post to.
-5. Copy the token. It works for a short time only, so do step 4 now.
+5. Copy the token. It works for a short time only, so do step 4 now. Never paste it into a chat, an issue or an AI assistant.
+
+To check a token first, use Meta's own page: https://developers.facebook.com/tools/debug/accesstoken/
 
 ## 4. Connect
 

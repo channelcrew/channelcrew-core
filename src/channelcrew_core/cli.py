@@ -32,6 +32,8 @@ ENV = """\
 # Instagram: developers.facebook.com > your app > App settings > Basic
 META_APP_ID=
 META_APP_SECRET=
+# Only for AI drafts in channelcrew-lessons: aistudio.google.com/api-keys
+GEMINI_API_KEY=
 """
 
 
