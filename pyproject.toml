@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "channelcrew-core"
+version = "0.1.0.dev0"
+description = "Shared foundation for the ChannelCrew projects: settings, database, safety, posting limits, locks and notifications."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ChannelCrew contributors" }]
+dependencies = ["PyYAML>=6.0", "portalocker>=2.8"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/channelcrew_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
