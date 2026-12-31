@@ -9,7 +9,7 @@ and posts Reels you already have.
 |---|---|
 | Settings from `config.yaml`, keys from `.env` | YouTube upload through the official API |
 | Local SQLite database | |
-| Safety helpers (allowed hosts, safe file names, hidden secrets) | Setup guides for each key |
+| Safety helpers (allowed hosts, safe file names, hidden secrets) | Setup guides for the other keys |
 | Daily limits, spacing and posting windows per account | Opt-in YouTube Studio upload |
 | Locks, so two runs never post at once | |
 | Desktop notifications (best effort) | |
@@ -32,6 +32,8 @@ Your files live in one folder, `~/channelcrew` by default. Set `CHANNELCREW_HOME
 | `channelcrew support-off` | Hides the support message for 30 days |
 
 `ID` is your own short name for the video. Add `--help` to any command for its options.
+
+Guide: [connect Instagram](docs/keys/instagram.md).
 
 Built on the shared core; add the other projects any time.
 
