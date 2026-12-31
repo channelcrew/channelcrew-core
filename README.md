@@ -12,7 +12,7 @@ Start here: [set it up](docs/setup.md), then [daily use](docs/daily-use.md).
 | Settings from `config.yaml`, keys from `.env` | YouTube upload through the official API |
 | Local SQLite database | |
 | Safety helpers (allowed hosts, safe file names, hidden secrets) | Setup guides for the other keys |
-| Daily limits, spacing and posting windows per account | Opt-in YouTube Studio upload |
+| Daily limits, spacing and posting windows per account | |
 | Locks, so two runs never post at once | |
 | Desktop notifications (best effort) | |
 | Support message (can be switched off for 30 days) | |
