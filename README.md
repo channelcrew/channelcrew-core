@@ -47,10 +47,9 @@ Your files live in one folder, `~/channelcrew` by default. Set `CHANNELCREW_HOME
 |---|---|
 | channelcrew-core (this one) | Works today |
 | [channelcrew-campaigns](https://github.com/channelcrew/channelcrew-campaigns): find and track clipping campaigns | Works today |
-| channelcrew-clips: clips from streams you have permission to use | Planned |
+| [channelcrew-clips](https://github.com/channelcrew/channelcrew-clips): gaming clips from videos you have permission to use | Works today |
 | channelcrew-lessons: coding lesson videos | Planned |
 | channelcrew-insights: learn from your own channel's numbers | Planned |
-
 
 Built on the shared core; add the other projects any time.
 
