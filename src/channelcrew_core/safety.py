@@ -23,7 +23,7 @@ ALLOWED_MEDIA_HOSTS = frozenset({
 })
 
 _CTRL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
-_SECRETS = re.compile(r"(access_token|client_secret|refresh_token|key)=([^&\s]+)", re.I)
+_SECRETS = re.compile(r"(access_token|fb_exchange_token|client_secret|refresh_token|key)=([^&\s]+)", re.I)
 _AUTH = re.compile(r"\b(Bearer|OAuth)\s+[^\s'\",]+", re.I)
 
 
@@ -74,6 +74,18 @@ def inside(base: Path, path: Path) -> Path:
     if not real.is_relative_to(Path(base).resolve()):
         raise ValueError(f"path escapes {base}: {path}")
     return real
+
+
+def write_private(path: Path, text: str) -> None:
+    """Write a token file that is owner-only from the start, replacing the old one in one step."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    make_private(path.parent)
+    temp = path.with_name(path.name + ".new")
+    temp.unlink(missing_ok=True)
+    with open(os.open(temp, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w", encoding="utf-8") as fh:
+        fh.write(text)
+    os.replace(temp, path)
 
 
 def make_private(path: Path) -> None:

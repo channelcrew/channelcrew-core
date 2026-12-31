@@ -9,7 +9,7 @@ from pathlib import Path
 import yaml
 
 DEFAULTS: dict = {
-    "paths": {"db": "data/channelcrew.db", "reports": "reports", "logs": "logs"},
+    "paths": {"db": "data/channelcrew.db", "reports": "reports", "logs": "logs", "outbox": "outbox"},
     "limits": {"max_posts_per_day": 4, "min_minutes_between_posts": 150},
     "channels": {},
 }
