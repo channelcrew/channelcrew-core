@@ -4,7 +4,8 @@ This lets ChannelCrew post Reels to **your own** account through Instagram's off
 free Meta app. It never uses a browser or your Instagram password.
 
 Checked against Meta's documentation on 31 December 2026. Meta renames its menus often: if a name differs,
-look for the closest match. These steps have not been tried from start to finish with a new Meta app yet.
+look for the closest match. Steps 2 to 5 were tested with a real account and an existing
+Meta app; step 1 has not been tried with a new app yet.
 
 ## Before you start
 

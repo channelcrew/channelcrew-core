@@ -3,7 +3,9 @@
 The shared foundation of the ChannelCrew projects. It does not make videos: it prepares YouTube uploads
 and posts Reels you already have.
 
-**Status: early development, not released.**
+**Read [WARNINGS.md](WARNINGS.md) first.** Status: early version. It works, but expect rough edges.
+
+Start here: [set it up](docs/setup.md), then [daily use](docs/daily-use.md).
 
 | Works today (covered by tests) | Planned |
 |---|---|
@@ -15,7 +17,7 @@ and posts Reels you already have.
 | Desktop notifications (best effort) | |
 | Support message (can be switched off for 30 days) | |
 | YouTube upload kit: one folder with the video, title, description and tags, for you to upload by hand | |
-| Instagram Reels through the official Graph API (tested with simulated replies only, not yet with a real account) | |
+| Instagram Reels through the official Graph API (tested with a real account) | |
 
 Your files live in one folder, `~/channelcrew` by default. Set `CHANNELCREW_HOME` to move it.
 
@@ -33,14 +35,23 @@ Your files live in one folder, `~/channelcrew` by default. Set `CHANNELCREW_HOME
 
 `ID` is your own short name for the video. Add `--help` to any command for its options.
 
-Guide: [connect Instagram](docs/keys/instagram.md).
+## Guides
+
+[Set up](docs/setup.md) | [Connect Instagram](docs/keys/instagram.md) | [Daily use](docs/daily-use.md) |
+[Settings](docs/config.md) | [Troubleshooting](docs/troubleshooting.md) | [Questions](FAQ.md) |
+[Limitations](LIMITATIONS.md) | [Security](SECURITY.md) | [Contributing](CONTRIBUTING.md)
+
+## The ChannelCrew family
+
+| Project | Status |
+|---|---|
+| channelcrew-core (this one) | Works today |
+| [channelcrew-campaigns](https://github.com/channelcrew/channelcrew-campaigns): find and track clipping campaigns | Works today |
+| channelcrew-clips: clips from streams you have permission to use | Planned |
+| channelcrew-lessons: coding lesson videos | Planned |
+| channelcrew-insights: learn from your own channel's numbers | Planned |
+
 
 Built on the shared core; add the other projects any time.
-
-## Development
-
-    python -m venv .venv
-    .venv/bin/pip install -e ".[dev]"      # Windows: .venv\Scripts\pip
-    .venv/bin/python -m pytest
 
 Licence: MIT.
